@@ -1,5 +1,5 @@
 # 💫 Hello world! I'm Skalla (/ Sussu), a Finnish web developer
-- 📚 I'm a 31-year-old IT engineer. My native language is Finnish, but I can also work in English. 
+- 📚 I'm a 32-year-old IT engineer. My native language is Finnish, but I can also work in English. 
 - 🔭 My strengths include understanding the whole and thinking outside the box.
 - ✨ I have worked on a virtual reality application, as well as completed a mobile game as my thesis. 
 
